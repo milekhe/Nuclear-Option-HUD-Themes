@@ -1,0 +1,71 @@
+{
+    "id": "default_sd4m9x",
+    "TextStyles": [
+        {
+            "Label": {
+                "instanceID": 7214
+            },
+            "labelName": "Menu_TextMainColor",
+            "Style": {
+                "Color": {
+                    "r": 1.0,
+                    "g": 0.94117647,
+                    "b": 0.82745098,
+                    "a": 0.0
+                },
+                "Font": {
+                    "instanceID": 0
+                },
+                "Material": {
+                    "instanceID": 0
+                }
+            }
+        }
+    ],
+    "ImageStyles": [
+        {
+            "Label": {
+                "instanceID": 7212
+            },
+            "labelName": "Menu_ImageMainColor",
+            "Style": {
+                "Color": {
+                    "r": 1.0,
+                    "g": 0.72941176,
+                    "b": 0.33333333,
+                    "a": 0.0
+                }
+            }
+        }
+    ],
+    "ButtonStyles": [
+        {
+            "Label": {
+                "instanceID": 7210
+            },
+            "labelName": "Menu_ButtonMainColor",
+            "Style": {
+                "Text": {
+                    "Color": {
+                        "r": 0.14509804,
+                        "g": 0.08627451,
+                        "b": 0.03137255,
+                        "a": 0.0
+                    },
+                    "Font": {
+                        "instanceID": 0
+                    },
+                    "Material": {
+                        "instanceID": 0
+                    }
+                },
+                "Color": {
+                    "r": 1.0,
+                    "g": 0.79215686,
+                    "b": 0.40784314,
+                    "a": 0.0
+                }
+            }
+        }
+    ]
+}

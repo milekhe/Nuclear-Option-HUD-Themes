@@ -1,0 +1,62 @@
+{
+    "id": "default_sd4m9x",
+    "TextStyles": [
+        {
+            "Label": {
+                "instanceID": 7218
+            },
+            "labelName": "TacScreen_TextMainColor",
+            "Style": {
+                "Color": {
+                    "r": 1.0,
+                    "g": 0.8627451,
+                    "b": 0.57647059,
+                    "a": 0.0
+                },
+                "Font": {
+                    "instanceID": 0
+                },
+                "Material": {
+                    "instanceID": 0
+                }
+            }
+        },
+        {
+            "Label": {
+                "instanceID": 7220
+            },
+            "labelName": "TacScreen_TextSecondaryColor",
+            "Style": {
+                "Color": {
+                    "r": 0.83137255,
+                    "g": 0.92941176,
+                    "b": 1.0,
+                    "a": 0.0
+                },
+                "Font": {
+                    "instanceID": 0
+                },
+                "Material": {
+                    "instanceID": 0
+                }
+            }
+        }
+    ],
+    "ImageStyles": [
+        {
+            "Label": {
+                "instanceID": 7216
+            },
+            "labelName": "TacScreen_ImageMainColor",
+            "Style": {
+                "Color": {
+                    "r": 1.0,
+                    "g": 0.70980392,
+                    "b": 0.33333333,
+                    "a": 0.0
+                }
+            }
+        }
+    ],
+    "ButtonStyles": []
+}

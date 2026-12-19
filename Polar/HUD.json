@@ -1,0 +1,152 @@
+{
+    "id": "default_pv8c2k",
+    "TextStyles": [
+        {
+            "Label": {
+                "instanceID": 7206
+            },
+            "labelName": "HUD_TextMainColor",
+            "Style": {
+                "Color": {
+                    "r": 0.45490196,
+                    "g": 0.97647059,
+                    "b": 1.0,
+                    "a": 0.0
+                },
+                "Font": {
+                    "instanceID": 0
+                },
+                "Material": {
+                    "instanceID": 0
+                }
+            }
+        },
+        {
+            "Label": {
+                "instanceID": 7208
+            },
+            "labelName": "HUD_TextWarningColor",
+            "Style": {
+                "Color": {
+                    "r": 1.0,
+                    "g": 0.6,
+                    "b": 0.25882353,
+                    "a": 0.0
+                },
+                "Font": {
+                    "instanceID": 0
+                },
+                "Material": {
+                    "instanceID": 0
+                }
+            }
+        },
+        {
+            "Label": {
+                "instanceID": 7204
+            },
+            "labelName": "HUD_TextAlertColor",
+            "Style": {
+                "Color": {
+                    "r": 1.0,
+                    "g": 0.14117647,
+                    "b": 0.34901961,
+                    "a": 0.0
+                },
+                "Font": {
+                    "instanceID": 0
+                },
+                "Material": {
+                    "instanceID": 0
+                }
+            }
+        }
+    ],
+    "ImageStyles": [
+        {
+            "Label": {
+                "instanceID": 7196
+            },
+            "labelName": "HUD_ImageMainColor",
+            "Style": {
+                "Color": {
+                    "r": 0.0,
+                    "g": 0.90588235,
+                    "b": 1.0,
+                    "a": 0.0
+                }
+            }
+        },
+        {
+            "Label": {
+                "instanceID": 7202
+            },
+            "labelName": "HUD_ImageWarningColor",
+            "Style": {
+                "Color": {
+                    "r": 1.0,
+                    "g": 0.6,
+                    "b": 0.25882353,
+                    "a": 0.0
+                }
+            }
+        },
+        {
+            "Label": {
+                "instanceID": 7192
+            },
+            "labelName": "HUD_ImageAlertColor",
+            "Style": {
+                "Color": {
+                    "r": 1.0,
+                    "g": 0.14117647,
+                    "b": 0.34901961,
+                    "a": 0.0
+                }
+            }
+        },
+        {
+            "Label": {
+                "instanceID": 7194
+            },
+            "labelName": "HUD_ImageHitMarker",
+            "Style": {
+                "Color": {
+                    "r": 1.0,
+                    "g": 1.0,
+                    "b": 1.0,
+                    "a": 0.0
+                }
+            }
+        },
+        {
+            "Label": {
+                "instanceID": 7200
+            },
+            "labelName": "HUD_ImageReloadBar",
+            "Style": {
+                "Color": {
+                    "r": 0.32941176,
+                    "g": 0.51764706,
+                    "b": 1.0,
+                    "a": 0.0
+                }
+            }
+        },
+        {
+            "Label": {
+                "instanceID": 7198
+            },
+            "labelName": "HUD_ImageNegativeThrottle",
+            "Style": {
+                "Color": {
+                    "r": 1.0,
+                    "g": 0.6,
+                    "b": 0.25882353,
+                    "a": 0.0
+                }
+            }
+        }
+    ],
+    "ButtonStyles": []
+}

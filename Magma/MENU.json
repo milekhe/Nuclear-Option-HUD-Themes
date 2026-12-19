@@ -1,0 +1,71 @@
+{
+    "id": "default_qbh38d",
+    "TextStyles": [
+        {
+            "Label": {
+                "instanceID": 7214
+            },
+            "labelName": "Menu_TextMainColor",
+            "Style": {
+                "Color": {
+                    "r": 1.0,
+                    "g": 0.97254902,
+                    "b": 0.95294118,
+                    "a": 0.0
+                },
+                "Font": {
+                    "instanceID": 0
+                },
+                "Material": {
+                    "instanceID": 0
+                }
+            }
+        }
+    ],
+    "ImageStyles": [
+        {
+            "Label": {
+                "instanceID": 7212
+            },
+            "labelName": "Menu_ImageMainColor",
+            "Style": {
+                "Color": {
+                    "r": 0.71764706,
+                    "g": 0.09803922,
+                    "b": 0.18823529,
+                    "a": 0.0
+                }
+            }
+        }
+    ],
+    "ButtonStyles": [
+        {
+            "Label": {
+                "instanceID": 7210
+            },
+            "labelName": "Menu_ButtonMainColor",
+            "Style": {
+                "Text": {
+                    "Color": {
+                        "r": 1.0,
+                        "g": 0.97254902,
+                        "b": 0.95294118,
+                        "a": 0.0
+                    },
+                    "Font": {
+                        "instanceID": 0
+                    },
+                    "Material": {
+                        "instanceID": 0
+                    }
+                },
+                "Color": {
+                    "r": 0.05882353,
+                    "g": 0.05490196,
+                    "b": 0.06666667,
+                    "a": 0.0
+                }
+            }
+        }
+    ]
+}

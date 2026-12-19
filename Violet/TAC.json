@@ -1,0 +1,62 @@
+{
+    "id": "default_7da9qd",
+    "TextStyles": [
+        {
+            "Label": {
+                "instanceID": 7218
+            },
+            "labelName": "TacScreen_TextMainColor",
+            "Style": {
+                "Color": {
+                    "r": 0.87843137,
+                    "g": 0.80392157,
+                    "b": 1.0,
+                    "a": 0.0
+                },
+                "Font": {
+                    "instanceID": 0
+                },
+                "Material": {
+                    "instanceID": 0
+                }
+            }
+        },
+        {
+            "Label": {
+                "instanceID": 7220
+            },
+            "labelName": "TacScreen_TextSecondaryColor",
+            "Style": {
+                "Color": {
+                    "r": 0.6,
+                    "g": 0.78431373,
+                    "b": 0.92941176,
+                    "a": 0.0
+                },
+                "Font": {
+                    "instanceID": 0
+                },
+                "Material": {
+                    "instanceID": 0
+                }
+            }
+        }
+    ],
+    "ImageStyles": [
+        {
+            "Label": {
+                "instanceID": 7216
+            },
+            "labelName": "TacScreen_ImageMainColor",
+            "Style": {
+                "Color": {
+                    "r": 0.69803922,
+                    "g": 0.6,
+                    "b": 1.0,
+                    "a": 0.0
+                }
+            }
+        }
+    ],
+    "ButtonStyles": []
+}

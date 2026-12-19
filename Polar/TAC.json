@@ -1,0 +1,62 @@
+{
+    "id": "default_pv8c2k",
+    "TextStyles": [
+        {
+            "Label": {
+                "instanceID": 7218
+            },
+            "labelName": "TacScreen_TextMainColor",
+            "Style": {
+                "Color": {
+                    "r": 0.2745098,
+                    "g": 0.96078431,
+                    "b": 1.0,
+                    "a": 0.0
+                },
+                "Font": {
+                    "instanceID": 0
+                },
+                "Material": {
+                    "instanceID": 0
+                }
+            }
+        },
+        {
+            "Label": {
+                "instanceID": 7220
+            },
+            "labelName": "TacScreen_TextSecondaryColor",
+            "Style": {
+                "Color": {
+                    "r": 0.61176471,
+                    "g": 0.73333333,
+                    "b": 1.0,
+                    "a": 0.0
+                },
+                "Font": {
+                    "instanceID": 0
+                },
+                "Material": {
+                    "instanceID": 0
+                }
+            }
+        }
+    ],
+    "ImageStyles": [
+        {
+            "Label": {
+                "instanceID": 7216
+            },
+            "labelName": "TacScreen_ImageMainColor",
+            "Style": {
+                "Color": {
+                    "r": 0.2,
+                    "g": 0.54117647,
+                    "b": 1.0,
+                    "a": 0.0
+                }
+            }
+        }
+    ],
+    "ButtonStyles": []
+}
